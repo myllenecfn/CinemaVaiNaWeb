@@ -1,0 +1,140 @@
+@charset "UTF-8";
+/*  Seletor {propriedade: valor;}
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 200px;
+}
+
+.titulo {
+  color: white;
+}
+
+#btn1 {
+  background-color: red;
+}
+
+#btn2 {
+  background-color: red;
+}
+
+#btn3 {
+  background-color: red;
+}
+
+/* Fundo preto no site */
+body {
+  background-color: black;
+  color: white; /* texto branco para aparecer no fundo escuro */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container principal */
+main {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap; /* permite quebrar para a linha de baixo em telas pequenas */
+}
+
+/* Cada card de filme */
+main div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 200px;
+  text-align: center;
+  background-color: #111; /* fundo do card levemente diferente */
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Imagens padronizadas */
+main img {
+  width: 200px; /* largura fixa */
+  height: 300px; /* altura fixa */
+  -o-object-fit: cover;
+     object-fit: cover; /* corta a imagem para caber sem distorcer */
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Botões */
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: crimson;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: darkred;
+}
+
+/* Corpo da página */
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex; /* ativa o flexbox */
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: center; /* centraliza verticalmente */
+  height: 100vh; /* altura total da tela */
+  flex-direction: column; /* organiza o conteúdo em coluna */
+}
+
+/* Título centralizado */
+header h1.titulo {
+  font-size: 36px; /* ajuste do tamanho do título */
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+/* Efeito de destaque ao passar o mouse sobre o card */
+main div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 200px;
+  text-align: center;
+  background-color: #111;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s; /* animação suave */
+}
+
+/* Hover: aumenta e adiciona sombra */
+main div:hover {
+  transform: scale(1.1); /* aumenta 10% */
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.3); /* sombra brilhante */
+  z-index: 10; /* garante que fique sobre os outros cards */
+}
+
+/* Para as imagens dentro do card, opcionalmente podemos adicionar também */
+main div img {
+  width: 200px;
+  height: 300px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s; /* animação suave */
+}
+
+main div:hover img {
+  transform: scale(1.05); /* aumenta levemente a imagem */
+}/*# sourceMappingURL=style.css.map */
